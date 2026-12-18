@@ -7,9 +7,11 @@ return MainRun(args);
 
 static int MainRun(string[] args) {
     try {
+        if(args.Length==2 && args[0]=="--prefix-review") return PrefixReview.Run(args[1]);
+        if(args.Length==1 && args[0]=="--prefix-self-test") return PrefixReview.Test();
         if(args.Length==1 && args[0]=="--self-test") { SelfTest(); return 0; }
         if(args.Length==2 && args[0]=="--summary") { Summary(args[1]); return 0; }
-        if(args.Length!=1) throw new ArgumentException("Usage: OpeningScan <configuration.json> | --self-test");
+        if(args.Length!=1) throw new ArgumentException("Usage: OpeningScan <configuration.json> | --self-test | --prefix-review <settings.json> | --prefix-self-test");
         var config=JsonSerializer.Deserialize<Config>(File.ReadAllText(args[0]),JsonOptions())??throw new InvalidDataException("Empty configuration");
         if(File.Exists(config.Output)) throw new IOException("Output already exists; preserve prior reports.");
         var rows=ReadInventory(config.Inventory);

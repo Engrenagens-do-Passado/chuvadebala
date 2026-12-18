@@ -47,3 +47,5 @@ An unknown signature prevents decoding. A size and prefix check cannot verify th
 Exit code 0 requires complete selected coverage and no unknown signatures, 2 indicates partial coverage including empty selections, and 1 indicates invalid input or report failure. The synthetic checks cover wildcards, class selection, safe paths and ancestry, format rejection, changed files and truncation.
 
 Keep personal reports, game files, inputs, recordings and build artifacts out of Git.
+
+For an unknown signature, [compare the file header with configured movie names](PREFIX-REVIEW.md). The report keeps candidate names and format evidence separate.
