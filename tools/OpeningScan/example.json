@@ -1,0 +1,14 @@
+{
+  "Inventory": "C:\\private\\inventory\\bulletstorm.files.jsonl",
+  "Root": "D:\\authorized-installation",
+  "Output": "C:\\private\\opening-report.json",
+  "PackagePatterns": [
+    "*/BSStart.upk",
+    "*/SP_Prologue_WallWalking_P.upk",
+    "*/SP_Prologue_WallWalking_2P.upk",
+    "*/Crash_opening.upk",
+    "*/Flashback_Cutscene.upk"
+  ],
+  "MaxPackageBytes": 134217728,
+  "MapExtensions": [".storm", ".umap"]
+}

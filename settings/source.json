@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "targets": [
+    {
+      "id": "bulletstorm",
+      "name": "Bulletstorm Full Clip Edition",
+      "relativeRoot": null,
+      "appId": 501590,
+      "expectedExtensions": [
+        ".upk",
+        ".umap",
+        ".u"
+      ],
+      "bulkExtensions": [
+        ".tfc"
+      ],
+      "expectedRevisions": [
+        {
+          "version": 887,
+          "licensee": 41,
+          "byteOrder": "LE"
+        }
+      ]
+    }
+  ]
+}
